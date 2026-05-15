@@ -1,0 +1,16 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1.5" y="1.5" width="97" height="97" stroke="#F900D3" stroke-width="3"/>
+<path d="M20 50C20 33.4315 33.4315 20 50 20C66.5685 20 80 33.4315 80 50" stroke="#F900D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 50C35 33.4315 41.7157 20 50 20C58.2843 20 65 33.4315 65 50" stroke="#F900D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 50C20 46.6836 23.3545 44 27.5 44" stroke="#F900D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 50C35 46.6836 31.6455 44 27.5 44" stroke="#F900D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 50C35 46.6836 38.3545 44 42.5 44" stroke="#F900D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 74C50 77.3164 47.3164 80 44 80" stroke="#F900D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 74C38 77.3164 40.6836 80 44 80" stroke="#F900D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 50C50 46.6836 46.6455 44 42.5 44" stroke="#F900D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 50C50 46.6836 53.3545 44 57.5 44" stroke="#F900D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M65 50C65 46.6836 61.6455 44 57.5 44" stroke="#F900D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M65 50C65 46.6836 68.3545 44 72.5 44" stroke="#F900D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 50C80 46.6836 76.6455 44 72.5 44" stroke="#F900D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 74V20" stroke="#F900D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

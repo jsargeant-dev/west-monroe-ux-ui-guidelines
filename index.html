@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>West Monroe UX/UI Guidelines for LLMs</title>
+    <meta
+      name="description"
+      content="West Monroe UX/UI brand guidelines with direct machine-readable files for LLM-generated demos."
+    />
+    <link rel="icon" href="./assets/logo/wm_compass_pos_clr_rgb_august2024.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./brand/tokens.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="shell site-header__inner">
+        <a class="brand-link" href="#overview" aria-label="West Monroe UX/UI Guidelines">
+          <img src="./assets/logo/wm_h_pos_clr_rgb_august2024.svg" alt="West Monroe" />
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#logo">Logo</a>
+          <a href="#colors">Color</a>
+          <a href="#type">Type</a>
+          <a href="#components">Components</a>
+          <a href="#data-viz">Data Viz</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section" id="overview">
+        <div class="shell hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow">UX/UI Guidelines</p>
+            <h1>
+              West Monroe brand rules for human teams and LLM generated demos
+            </h1>
+            <p class="lede">
+              This packaged folder is the deployable guideline source. Use this HTML page for review, and expose the JSON, CSS, Markdown, and asset files directly for LLM consumption.
+            </p>
+            <div class="action-row">
+              <a class="button button--primary" href="./brand/brand-spec.json">Open brand-spec.json</a>
+              <a class="button button--secondary" href="./brand/llm-instructions.md">Open LLM instructions</a>
+              <a class="button button--secondary" href="./brand/component-spec.json">Open component spec</a>
+            </div>
+          </div>
+          <div class="hero__visual" aria-label="West Monroe visual composition example">
+            <img class="hero__grid" src="./assets/graphic/wm_whiteboard_grid_100_rgb_240912.svg" alt="" />
+            <img class="hero__photo hero__photo--main" src="./assets/hero/adobestock_634961397.jpeg" alt="Hands reviewing a dashboard on a laptop" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="rules">
+        <div class="shell">
+          <div class="section-head">
+            <p class="eyebrow">Core Rules</p>
+            <h2>Non-negotiables for generated demos</h2>
+          </div>
+          <div class="rule-grid">
+            <article class="rule">
+              <h3>IBM Plex Sans only</h3>
+              <p>All website typography uses IBM Plex Sans with approved weights and sizes.</p>
+            </article>
+            <article class="rule">
+              <h3>No gradients</h3>
+              <p>Use solid approved brand colors only. This includes backgrounds, text, charts, and borders.</p>
+            </article>
+            <article class="rule">
+              <h3>No shadows</h3>
+              <p>Use borders, solid blocks, overlap, spacing, and scale to create hierarchy.</p>
+            </article>
+            <article class="rule">
+              <h3>Square by default</h3>
+              <p>Use <code>border-radius: 0</code> for most surfaces. Rounded corners are rare small-component exceptions.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="logo">
+        <div class="shell">
+          <div class="section-head">
+            <p class="eyebrow">Logo</p>
+            <h2>Use the horizontal logo everywhere except favicons</h2>
+          </div>
+          <div class="logo-grid">
+            <article class="logo-sample">
+              <img src="./assets/logo/wm_h_pos_clr_rgb_august2024.svg" alt="West Monroe grounded blue horizontal logo" />
+              <p>Use on White, Light Gray, and Medium Gray.</p>
+            </article>
+            <article class="logo-sample logo-sample--dark">
+              <img src="./assets/logo/wm_h_rev_wht_rgb_august2024.svg" alt="West Monroe white horizontal logo" />
+              <p>Use on Grounded Blue and approved dark surfaces.</p>
+            </article>
+          </div>
+          <div class="note-row">
+            <p>Minimum on-screen symbol height: <strong>24px</strong>.</p>
+            <p>Clear space: <strong>0.5x</strong> logo height on every side.</p>
+            <p>Compass mark: favicon only.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--muted" id="colors">
+        <div class="shell">
+          <div class="section-head">
+            <p class="eyebrow">Color</p>
+            <h2>Dominant palette, sparing accents, accessible text</h2>
+          </div>
+
+          <div class="palette-group">
+            <h3>Primary Palette</h3>
+            <div class="swatch-grid">
+              <div class="swatch swatch--white"><span>White</span><code>#FFFFFF</code></div>
+              <div class="swatch swatch--blue"><span>Grounded Blue</span><code>#070154</code></div>
+            </div>
+          </div>
+
+          <div class="palette-group">
+            <h3>Accent Palette</h3>
+            <div class="swatch-grid">
+              <div class="swatch swatch--magenta"><span>Highlight Magenta</span><code>#F900D3</code></div>
+              <div class="swatch swatch--highlight-blue"><span>Highlight Blue</span><code>#0047FF</code></div>
+            </div>
+            <p class="small-note">
+              Highlight Magenta and Highlight Blue may be text only in approved WCAG 2.0 pairings.
+            </p>
+          </div>
+
+          <div class="palette-group">
+            <h3>Supporting Neutrals</h3>
+            <div class="swatch-grid">
+              <div class="swatch swatch--dark-gray"><span>Dark Gray</span><code>#50658E</code></div>
+              <div class="swatch swatch--medium-gray"><span>Medium Gray</span><code>#CED7E6</code></div>
+              <div class="swatch swatch--light-gray"><span>Light Gray</span><code>#E8EEF8</code></div>
+            </div>
+          </div>
+
+          <div class="accessibility-block">
+            <h3>WCAG 2.0 text pairings</h3>
+            <div class="pairing-grid">
+              <div class="pairing pairing--blue-white">Grounded Blue on White</div>
+              <div class="pairing pairing--white-blue">White on Grounded Blue</div>
+              <div class="pairing pairing--magenta-blue">Highlight Magenta on Grounded Blue</div>
+              <div class="pairing pairing--blue-magenta">Grounded Blue on Highlight Magenta</div>
+              <div class="pairing pairing--blue-light">Highlight Blue on Light Gray</div>
+            </div>
+            <p class="small-note">
+              Magenta with White is reserved for large text only: 14pt bold or 18pt regular.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="type">
+        <div class="shell">
+          <div class="section-head">
+            <p class="eyebrow">Typography</p>
+            <h2>IBM Plex Sans website styles</h2>
+          </div>
+          <div class="type-table" role="table" aria-label="Typography styles">
+            <div role="row" class="type-row type-row--head">
+              <span role="columnheader">Style</span>
+              <span role="columnheader">Weight</span>
+              <span role="columnheader">Case</span>
+              <span role="columnheader">Size / Line</span>
+            </div>
+            <div role="row" class="type-row"><span>Display</span><span>Bold</span><span>All Caps</span><span>42 / 120%</span></div>
+            <div role="row" class="type-row"><span>H1</span><span>Bold</span><span>All Caps</span><span>28 / 120%</span></div>
+            <div role="row" class="type-row"><span>H2</span><span>Bold</span><span>All Caps</span><span>24 / 120%</span></div>
+            <div role="row" class="type-row"><span>Subhead</span><span>Bold</span><span>Sentence</span><span>30 / 130%</span></div>
+            <div role="row" class="type-row"><span>P2</span><span>Regular</span><span>Sentence</span><span>18 / 130%</span></div>
+            <div role="row" class="type-row"><span>Large Stats</span><span>Medium</span><span>Sentence</span><span>120 / 130%</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--blue" id="components">
+        <div class="shell">
+          <div class="section-head">
+            <p class="eyebrow eyebrow--inverse">Components</p>
+            <h2>Component rules are extracted from the source HTML examples</h2>
+          </div>
+          <div class="component-stack">
+            <article class="component component--light">
+              <div>
+                <h3>Primary / White BG</h3>
+                <p>Click one button to preview the focused state. The others move into disabled state.</p>
+              </div>
+              <div class="button-size-run js-focus-group">
+                <button class="primary-button primary-button-small" type="button">Learn More</button>
+                <button class="primary-button primary-button-medium" type="button">Learn More</button>
+                <button class="primary-button primary-button-large" type="button">Learn More</button>
+              </div>
+            </article>
+
+            <article class="component component--dark">
+              <div>
+                <h3>Primary / Grounded Blue BG</h3>
+                <p>Inverse buttons use white fill by default, then Highlight Blue with a Magenta focus border.</p>
+              </div>
+              <div class="button-size-run js-focus-group">
+                <button class="primary-button primary-button-inverse primary-button-small" type="button">Contact Us</button>
+                <button class="primary-button primary-button-inverse primary-button-medium" type="button">Contact Us</button>
+                <button class="primary-button primary-button-inverse primary-button-large" type="button">Contact Us</button>
+              </div>
+            </article>
+
+            <article class="component component--light">
+              <div>
+                <h3>Secondary / White BG</h3>
+                <p>Secondary buttons use a transparent fill with a Grounded Blue border.</p>
+              </div>
+              <div class="button-size-run js-focus-group">
+                <button class="secondary-button secondary-button-small" type="button">Learn More</button>
+                <button class="secondary-button secondary-button-medium" type="button">Learn More</button>
+                <button class="secondary-button secondary-button-large" type="button">Learn More</button>
+              </div>
+            </article>
+
+            <article class="component component--dark">
+              <div>
+                <h3>Secondary / Grounded Blue BG</h3>
+                <p>Dark-surface secondary buttons use white text and border, with Dark Gray hover/focus fill.</p>
+              </div>
+              <div class="button-size-run js-focus-group">
+                <button class="secondary-button secondary-button-dark secondary-button-small" type="button">Contact Us</button>
+                <button class="secondary-button secondary-button-dark secondary-button-medium" type="button">Contact Us</button>
+                <button class="secondary-button secondary-button-dark secondary-button-large" type="button">Contact Us</button>
+              </div>
+            </article>
+
+            <article class="component component--gray">
+              <div>
+                <h3>Search</h3>
+                <p>Search fields can use the same rounded corner radius as buttons.</p>
+              </div>
+              <div class="field-card field-card--interactive js-field-demo">
+                <label class="field-shell" for="field-search">
+                  <input id="field-search" type="text" value="Search for...." readonly />
+                  <img src="./assets/icons/search.svg" alt="" />
+                </label>
+                <div class="dropdown-list" aria-hidden="true">
+                  <a href="#"><strong>Generative AI</strong></a>
+                  <a href="#"><strong>AI</strong> Strategies</a>
+                  <a href="#">Build <strong>AI</strong> into your business</a>
+                  <a class="dropdown-list__cta" href="#">Show all results</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="data-viz">
+        <div class="shell">
+          <div class="section-head">
+            <p class="eyebrow">Data Visualization</p>
+            <h2>Use palette order as the sequence</h2>
+          </div>
+          <div class="viz-row" aria-label="Categorical data visualization palette">
+            <span style="--viz:#f900d3">1</span>
+            <span style="--viz:#00e8fa">2</span>
+            <span style="--viz:#1dd566">3</span>
+            <span style="--viz:#ffc700">4</span>
+            <span style="--viz:#b641ff">5</span>
+            <span style="--viz:#00fcb0">6</span>
+            <span style="--viz:#ff8a00">7</span>
+            <span style="--viz:#00a3ff">8</span>
+            <span style="--viz:#f52c00">9</span>
+          </div>
+          <p>
+            For accessibility, use direct descriptive labels and leader lines. Do not rely only on legends.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section--muted" id="prompt">
+        <div class="shell split">
+          <div>
+            <p class="eyebrow">Prompt Add-On</p>
+            <h2>Copy this into LLM build prompts</h2>
+          </div>
+          <div>
+            <button class="copy-button" type="button" data-copy-target="prompt-text">Copy</button>
+            <pre id="prompt-text" class="prompt-text">Use West Monroe UX/UI guidelines. Use IBM Plex Sans only, loaded from the documented Google Fonts URL or an approved self-hosted equivalent. Use White and Grounded Blue as dominant colors, with sparse accents from Highlight Magenta and Highlight Blue. Do not use gradients or shadows. Use square corners for layout surfaces; approved buttons and search fields may use the rounded 80px control treatment. Use borders, solid blocks, spacing, and scale for visual hierarchy. Use the full horizontal West Monroe logo, and use the compass mark only as a favicon. Follow WCAG 2.0 AA accessible text/background pairings. Start from the closest provided starter template when useful.</pre>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell site-footer__inner">
+        <img src="./assets/logo/wm_h_rev_wht_rgb_august2024.svg" alt="West Monroe" />
+        <div class="footer-links">
+          <a href="./brand/brand-spec.json">brand-spec.json</a>
+          <a href="./brand/tokens.json">tokens.json</a>
+          <a href="./brand/component-spec.json">component-spec.json</a>
+          <a href="./assets/asset-manifest.json">asset-manifest.json</a>
+          <a href="./examples/proposal.html">proposal.html</a>
+          <a href="./examples/nav-hero-footer.html">nav-hero-footer.html</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "manifest_type": "asset_manifest",
+  "brand": "West Monroe",
+  "version": "2026-04-29-packaged",
+  "assets": {
+    "logos": {
+      "horizontal_grounded_blue_svg": "./logo/wm_h_pos_clr_rgb_august2024.svg",
+      "horizontal_grounded_blue_png": "./logo/wm_h_pos_clr_rgb_august2024.png",
+      "horizontal_white_svg": "./logo/wm_h_rev_wht_rgb_august2024.svg",
+      "horizontal_white_png": "./logo/wm_h_rev_wht_rgb_august2024.png",
+      "favicon_grounded_blue_svg": "./logo/wm_compass_pos_clr_rgb_august2024.svg",
+      "favicon_grounded_blue_png": "./logo/wm_compass_pos_clr_rgb_august2024.png",
+      "favicon_white_svg": "./logo/wm_compass_rev_wht_rgb_august2024.svg",
+      "favicon_white_png": "./logo/wm_compass_rev_wht_rgb_august2024.png"
+    },
+    "graphics": {
+      "whiteboard_grid": "./graphic/wm_whiteboard_grid_100_rgb_240912.svg"
+    },
+    "icons": {
+      "menu": "./icons/menu.svg",
+      "search": "./icons/search.svg",
+      "arrow_forward": "./icons/arrow_forward.svg",
+      "check": "./icons/check.svg",
+      "close": "./icons/close.svg",
+      "location": "./icons/location_on.svg",
+      "financial_services": "./icons/financial_services.svg",
+      "healthcare": "./icons/healthcare.svg",
+      "hightech": "./icons/hightech.svg",
+      "insurance": "./icons/insurance.svg",
+      "private_equity": "./icons/private_equity.svg",
+      "retail": "./icons/retail.svg"
+    }
+  }
+}

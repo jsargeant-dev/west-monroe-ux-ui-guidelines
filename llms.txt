@@ -1,0 +1,34 @@
+# West Monroe UX/UI Guidelines for LLMs
+
+Use these files as the canonical machine-readable brand sources. Paths are relative to the deployed site root unless a file says otherwise.
+
+- /brand/brand-spec.json
+- /brand/tokens.json
+- /brand/tokens.css
+- /brand/llm-instructions.md
+- /brand/component-spec.json
+- /brand/logo-spec.json
+- /brand/color-spec.json
+- /brand/typography-spec.json
+- /brand/surface-composition-spec.json
+- /assets/asset-manifest.json
+- /examples/proposal.html
+- /examples/nav-hero-footer.html
+
+Font source:
+
+- Use IBM Plex Sans only. Load it from Google Fonts when web access is available: https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap
+- If Google Fonts cannot be loaded, use an approved self-hosted IBM Plex Sans equivalent. Do not substitute another typeface.
+
+Core rules:
+
+- Use White and Grounded Blue as the dominant palette.
+- Use approved accent colors sparingly.
+- Use no gradients.
+- Use no shadows.
+- Use square corners for layout surfaces.
+- Approved buttons and search fields may use the rounded 80px component treatment.
+- Use the full horizontal logo for all brand placements.
+- Use the compass mark only as a favicon.
+- Follow WCAG 2.0 AA accessibility pairings.
+- Use starter templates as implementation baselines, not as mandatory layouts.

@@ -1,0 +1,16 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1.5" y="1.5" width="97" height="97" stroke="#F900D3" stroke-width="3"/>
+<path d="M20 80H79.9999" stroke="#F900D3" stroke-width="3" stroke-miterlimit="10"/>
+<path d="M31.9998 39.1992H24.7998V79.9992H31.9998V39.1992Z" stroke="#F900D3" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M32.0001 80H68V63.2H32.0001V80Z" stroke="#F900D3" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M80 72.8008H68V80.0008H80V72.8008Z" stroke="#F900D3" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M36.8 63.1992H44V55.9992H36.8V63.1992Z" stroke="#F900D3" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M63.1999 72.8008H58.3999" stroke="#F900D3" stroke-width="3" stroke-miterlimit="10"/>
+<path d="M55.9997 72.8008H51.1997" stroke="#F900D3" stroke-width="3" stroke-miterlimit="10"/>
+<path d="M48.8 72.8008H44" stroke="#F900D3" stroke-width="3" stroke-miterlimit="10"/>
+<path d="M41.5998 72.8008H36.7998" stroke="#F900D3" stroke-width="3" stroke-miterlimit="10"/>
+<path d="M41.6001 53.6C41.6001 46.4 56.0001 51.2 56.0001 44" stroke="#F900D3" stroke-width="3" stroke-miterlimit="10"/>
+<path d="M29.6001 36.8C29.6001 29.6 36.8001 36.8 41.6001 29.6C46.4001 22.4 51.2001 22.4 56.0001 27.2C63.2 34.4 75.2 27.2 80 20" stroke="#F900D3" stroke-width="3" stroke-miterlimit="10"/>
+<path d="M58.3999 63.2L67.9999 56V63.2" stroke="#F900D3" stroke-width="3" stroke-miterlimit="10"/>
+<path d="M48.7998 63.2L58.3998 56V63.2" stroke="#F900D3" stroke-width="3" stroke-miterlimit="10"/>
+</svg>

@@ -1,0 +1,134 @@
+{
+  "brand": {
+    "name": "West Monroe",
+    "spec_type": "component",
+    "version": "2026-05-06-component-baseline",
+    "status": "baseline_from_packaged_examples"
+  },
+  "source_priority": [
+    "Use this component spec with brand/tokens.json and brand/tokens.css.",
+    "Use examples/proposal.html and examples/nav-hero-footer.html as starter templates, not immutable design requirements.",
+    "Use index.html component examples as visual reinforcement."
+  ],
+  "global_rules": {
+    "font_family": "IBM Plex Sans",
+    "gradients_allowed": false,
+    "shadows_allowed": false,
+    "layout_surface_radius_px": 0,
+    "hierarchy_methods": [
+      "borders",
+      "solid color blocks",
+      "spacing",
+      "scale",
+      "typographic weight"
+    ]
+  },
+  "components": {
+    "buttons": {
+      "rule": "Buttons may use the approved 80px rounded control treatment. Do not apply pill rounding to layout containers.",
+      "radius_px": 80,
+      "primary_light_surface": {
+        "background": "#070154",
+        "text": "#FFFFFF",
+        "border": "#070154",
+        "hover_background": "#0047FF",
+        "focus_border": "#F900D3"
+      },
+      "primary_dark_surface": {
+        "background": "#FFFFFF",
+        "text": "#070154",
+        "border": "#FFFFFF",
+        "hover_background": "#0047FF",
+        "hover_text": "#FFFFFF",
+        "focus_border": "#F900D3"
+      },
+      "secondary_light_surface": {
+        "background": "transparent",
+        "text": "#070154",
+        "border": "#070154",
+        "hover_background": "#E8EEF8"
+      },
+      "secondary_dark_surface": {
+        "background": "transparent",
+        "text": "#FFFFFF",
+        "border": "#FFFFFF",
+        "hover_background": "#50658E"
+      },
+      "guidance": [
+        "Use concise command labels.",
+        "Keep icons optional and functional.",
+        "Disabled states should visibly reduce contrast while remaining legible."
+      ]
+    },
+    "search_fields": {
+      "rule": "Search fields may use the approved 80px rounded control treatment. Dropdowns may use the approved 20px radius.",
+      "field_radius_px": 80,
+      "dropdown_radius_px": 20,
+      "background": "#FFFFFF",
+      "text": "#070154",
+      "border": "#070154",
+      "icon": "assets/icons/search.svg"
+    },
+    "navigation": {
+      "rule": "Use the full horizontal logo, clear text links, IBM Plex Sans semibold nav text, and strong contrast.",
+      "logo_light_surface": "assets/logo/wm_h_pos_clr_rgb_august2024.svg",
+      "logo_dark_surface": "assets/logo/wm_h_rev_wht_rgb_august2024.svg",
+      "typography_token": "globalNav",
+      "active_state": {
+        "text": "#070154",
+        "underline_or_border": "#F900D3"
+      }
+    },
+    "layout_surfaces": {
+      "rule": "Cards, panels, tables, chart containers, image frames, and page sections are square by default.",
+      "radius_px": 0,
+      "border_default": "1px solid #CED7E6",
+      "emphasized_border": "2px solid #070154",
+      "disallowed": [
+        "box-shadow",
+        "drop-shadow",
+        "gradient backgrounds",
+        "large rounded cards",
+        "decorative pill containers"
+      ]
+    },
+    "links": {
+      "default": {
+        "text": "#0047FF",
+        "hover": "#F900D3"
+      },
+      "rule": "Use accessible color pairings and visible focus states. Do not rely on color alone when state is important."
+    },
+    "data_visualization": {
+      "rule": "Use the documented categorical, KPI, and deemphasis palettes in order. Label charts directly where possible.",
+      "categorical_sequence": [
+        "#F900D3",
+        "#00E8FA",
+        "#1DD566",
+        "#FFC700",
+        "#B641FF",
+        "#00FCB0",
+        "#FF8A00",
+        "#00A3FF",
+        "#F52C00"
+      ]
+    }
+  },
+  "starter_templates": [
+    {
+      "id": "proposal",
+      "path": "examples/proposal.html",
+      "usage": "Use as a rich proposal landing page starter."
+    },
+    {
+      "id": "nav_hero_footer",
+      "path": "examples/nav-hero-footer.html",
+      "usage": "Use as a compact starter for navigation, hero, and footer structure."
+    }
+  ],
+  "llm_rules": [
+    "Start from the closest starter template when building a similar artifact.",
+    "Preserve brand constraints even when adapting layout.",
+    "Do not treat starter imagery or content as required unless the task asks for it."
+  ]
+}

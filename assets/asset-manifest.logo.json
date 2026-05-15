@@ -1,0 +1,92 @@
+{
+  "manifest_type": "logo_assets",
+  "brand": "West Monroe",
+  "version": "2026-04-29-logo-only",
+  "base_path": "assets/logo",
+  "assets": [
+    {
+      "filename": "wm_h_pos_clr_rgb_august2024.svg",
+      "type": "logo",
+      "usage": "primary_horizontal_logo_on_light_backgrounds",
+      "format": "svg",
+      "variant": "grounded_blue",
+      "view_box": "0 0 344.6 72",
+      "sha256": "1792d6399d80ca979fc609aa50c9cc0dc1b9358132748180df858fb82ad39d86"
+    },
+    {
+      "filename": "wm_h_pos_clr_rgb_august2024.png",
+      "type": "logo",
+      "usage": "png_fallback_primary_horizontal_logo_on_light_backgrounds",
+      "format": "png",
+      "variant": "grounded_blue",
+      "dimensions_px": {
+        "width": 1436,
+        "height": 300
+      },
+      "sha256": "47a4eaa1be957777d3e106f5c1cc9f67dbfcda79d74fe7a7f2bcbb88b13fa341"
+    },
+    {
+      "filename": "wm_h_rev_wht_rgb_august2024.svg",
+      "type": "logo",
+      "usage": "primary_horizontal_logo_on_dark_backgrounds",
+      "format": "svg",
+      "variant": "white",
+      "view_box": "0 0 344.6 72",
+      "sha256": "78df46c598cfa5dc99a111b77f6d0b71f4b9bcef5beaf4568990517a43d157c9"
+    },
+    {
+      "filename": "wm_h_rev_wht_rgb_august2024.png",
+      "type": "logo",
+      "usage": "png_fallback_primary_horizontal_logo_on_dark_backgrounds",
+      "format": "png",
+      "variant": "white",
+      "dimensions_px": {
+        "width": 1436,
+        "height": 300
+      },
+      "sha256": "9b25d243f35352f8468c389fb0b70a238efc5da84fd62e111e25a6f216d3bcc9"
+    },
+    {
+      "filename": "wm_compass_pos_clr_rgb_august2024.svg",
+      "type": "favicon",
+      "usage": "favicon_only_light_context",
+      "format": "svg",
+      "variant": "grounded_blue",
+      "view_box": "0 0 72 72",
+      "sha256": "e2b3bd21bd492fd1bf6ea948abd4b845fa1b6ae54de31d8b2808da8faca302ef"
+    },
+    {
+      "filename": "wm_compass_pos_clr_rgb_august2024.png",
+      "type": "favicon",
+      "usage": "favicon_png_fallback_light_context",
+      "format": "png",
+      "variant": "grounded_blue",
+      "dimensions_px": {
+        "width": 72,
+        "height": 72
+      },
+      "sha256": "866ae44bffa3a26618e8bcee49d64ad8ca2f76c8f7e32e02e484f2f216b7030c"
+    },
+    {
+      "filename": "wm_compass_rev_wht_rgb_august2024.svg",
+      "type": "favicon",
+      "usage": "favicon_only_dark_context",
+      "format": "svg",
+      "variant": "white",
+      "view_box": "0 0 72 72",
+      "sha256": "6a0571b7ae7c697a921d80a46aa1c44a0f4befaaa36d0724f023e4a8a29c2b88"
+    },
+    {
+      "filename": "wm_compass_rev_wht_rgb_august2024.png",
+      "type": "favicon",
+      "usage": "favicon_png_fallback_dark_context",
+      "format": "png",
+      "variant": "white",
+      "dimensions_px": {
+        "width": 72,
+        "height": 72
+      },
+      "sha256": "5eac620b6e9ebfc4b34aa3b5aec60da8c333318f36eef7a2a0e049a3b1c0f3e5"
+    }
+  ]
+}

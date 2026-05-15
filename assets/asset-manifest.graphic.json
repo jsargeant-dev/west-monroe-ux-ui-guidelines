@@ -1,0 +1,25 @@
+{
+  "manifest_type": "graphic_assets",
+  "brand": "West Monroe",
+  "version": "2026-04-29-surface-composition",
+  "base_path": "assets/graphic",
+  "assets": [
+    {
+      "filename": "wm_whiteboard_grid_100_rgb_240912.svg",
+      "type": "graphic_element",
+      "usage": "single_supporting_matrix_grid_element",
+      "format": "svg",
+      "sha256": "23606a8f62b0c6d117fa2c77a087ae119fca552e5030e04e7bc796a8afda0bfb",
+      "rules": [
+        "Use as a single supporting composition layer.",
+        "Place photos, boxes, or other content elements on top of or adjacent to the grid asset.",
+        "Keep secondary to content.",
+        "Do not recolor.",
+        "Do not use as a full-page texture.",
+        "Do not tile, repeat, or pattern as a background.",
+        "Do not use as a background image inside boxes, cards, panels, containers, or section surfaces.",
+        "Do not treat as a required hero pattern."
+      ]
+    }
+  ]
+}
